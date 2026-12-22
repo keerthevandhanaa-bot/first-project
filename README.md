@@ -1,2 +1,2 @@
-# first-project
-This is my first repository for my first project
+# Li-Fi Data Transmission using Arduino
+Arduino based wireless data transmission using LED light signals (Li-Fi technology)
